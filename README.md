@@ -46,7 +46,7 @@ This repository **does not include** the MovieLens dataset files. Download Movie
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Nitharshan369/movie-recommendation-system.git
 cd Project
 ```
 
